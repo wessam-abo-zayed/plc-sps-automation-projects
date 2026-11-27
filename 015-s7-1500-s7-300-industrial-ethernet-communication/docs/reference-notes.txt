@@ -1,0 +1,6 @@
+https://www.solisplc.com/tutorials/open-user-communication-in-siemens-tia-portal#prerequisites
+
+
+
+NOTE:
+we laden both of the programs throgh MPI(USB) cables for each one 300 and 1500
